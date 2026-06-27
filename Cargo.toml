@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "crates/billboard-cli",
+    "crates/billboard-core",
+]
+resolver = "2"
